@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deepam Connect | Give lamp oil to a temple</title>
+<meta name="description" content="Give lamp oil or ghee to a temple. You choose the temple and a local shop, pay the shop directly, and the shop delivers.">
+<meta name="theme-color" content="#3d0716">
+<link rel="canonical" href="https://ai.onlyai.one/deepam/">
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OnlyAI Technology Solutions">
+<meta property="og:title" content="Deepam Connect: give lamp oil to a temple">
+<meta property="og:description" content="Choose a temple and a local shop, pay the shop directly, and the shop delivers the oil. Opens first in Tamil Nadu.">
+<meta property="og:url" content="https://ai.onlyai.one/deepam/">
+<meta property="og:image" content="https://ai.onlyai.one/deepam/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A temple tower at dusk with rows of burning oil lamps">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@600;700&family=Hind+Madurai:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--maroon:#8a1230;--night:#3d0716;--gold:#f5bd1f;--ink:#2b0d16;--soft:#6d4a54;--line:#dccfd3;--pale:#f9f1f2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 'Hind Madurai','Nirmala UI',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Baloo Thambi 2','Nirmala UI',system-ui,sans-serif;font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5.4vw,3.6rem);line-height:1.05}
+h2{font-size:clamp(1.8rem,3.6vw,2.5rem)}
+h3{font-size:1.4rem}
+p{margin:0}
+a{color:var(--maroon)}
+svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--maroon);outline-offset:3px;border-radius:6px}
+.dark :focus-visible{outline-color:var(--gold)}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(56px,8vw,96px)}
+.dark{background:var(--night);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:8px;border:2px solid var(--gold);background:var(--gold);color:var(--ink);font-weight:600;text-decoration:none;text-align:center}
+.btn:hover{background:#ffd04d;border-color:#ffd04d}
+.btn.out{background:none;color:#fff;border-color:#fff}.btn.out:hover{background:#fff;color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.hero{position:relative;overflow:hidden;background:linear-gradient(#2a0515,#6b0f2a 58%,#b8472e 88%)}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative}
+nav{display:flex;align-items:center;gap:4px 26px;padding-top:16px}
+nav b{flex:1;display:flex;align-items:center;gap:10px;font:700 1.4rem/1.2 'Baloo Thambi 2','Nirmala UI',sans-serif;white-space:nowrap}
+nav b svg{width:36px;height:36px;flex:none}
+nav a{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{text-decoration:underline}
+nav button{min-height:44px;padding:6px 16px;border:1px solid #fff;border-radius:8px;background:none;color:#fff;font:inherit;cursor:pointer}
+nav button:hover{background:#fff;color:var(--ink)}
+.say{display:grid;gap:20px;justify-items:start;max-width:540px;padding-block:clamp(56px,9vw,120px) clamp(210px,24vw,290px)}
+.say p{font-size:1.2rem;line-height:1.5}
+.say .state{font-size:1rem;background:#2a0515cc;padding:8px 14px;border-radius:8px}
+
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.steps svg{width:84px;height:84px;margin-bottom:16px}
+.steps p{color:var(--soft);margin-top:6px}
+
+.money{background:var(--gold)}
+.money .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,80px);align-items:center}
+.money p{font-size:1.12rem;margin-top:16px;max-width:34em}
+.flow{display:grid;gap:12px}
+.flow div{display:grid;grid-template-columns:8.5em 1fr;align-items:center;gap:16px}
+.flow b{font:700 1.4rem/1.2 'Baloo Thambi 2','Nirmala UI',sans-serif;background:var(--maroon);color:#fff;border-radius:10px;padding:16px;text-align:center}
+.flow i{font-style:normal;padding-left:0}
+.flow .arrow{grid-template-columns:8.5em 1fr}
+.flow .arrow svg{width:26px;height:46px;margin:0 auto}
+.flow .arrow i{font-weight:600}
+
+.see .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(36px,7vw,96px);align-items:center}
+.phone{border:10px solid var(--ink);border-radius:36px;overflow:hidden;background:#fff;box-shadow:0 24px 50px -20px #2b0d1666}
+.phone header{background:var(--maroon);color:#fff;padding:14px 18px;font-weight:600}
+.phone section{padding:18px;display:grid;gap:14px}
+.phone h3{font-size:1.5rem}
+.phone small{font-size:.9rem;color:var(--soft)}
+.need{border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:8px}
+.need span{display:flex;justify-content:space-between;gap:8px;font-weight:600}
+.bar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:#ecdfe2}
+.bar u{background:var(--maroon)}.bar s{background:var(--gold)}
+.fake{background:var(--gold);border-radius:8px;padding:12px;text-align:center;font-weight:600}
+.facts{margin:28px 0 0;padding:0;list-style:none;display:grid;gap:22px}
+.facts p{color:var(--soft);margin-top:2px;max-width:36em}
+
+.who{background:var(--pale)}
+.three{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.three article{background:#fff;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.three ul{margin:0;padding-left:1.2em;display:grid;gap:8px;flex:1}
+.three li::marker{color:var(--maroon)}
+.cost{font-weight:600;color:var(--maroon)}
+.three a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+
+.ask{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:1.1rem;padding:15px 0}
+details p{color:var(--soft);padding-bottom:18px;max-width:40em}
+
+.join .wrap{display:grid;gap:20px;justify-items:start}
+.join p{max-width:38em;font-size:1.12rem}
+.join p a{color:var(--gold)}
+.num{white-space:nowrap}
+footer{background:#2a0515;color:#e8d5da;padding-block:26px;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+footer a{color:#fff}
+:lang(ta) h1{font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.2}
+:lang(ta) h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.3}
+:lang(ta) h3{font-size:1.25rem;line-height:1.35}
+@media(max-width:900px){
+ nav a{display:none}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .three,.ask,.money .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){
+ .see .wrap{grid-template-columns:minmax(0,1fr)}
+ .phone{max-width:330px;margin:0 auto}
+ .hero>svg{top:auto;height:360px}
+ .say{padding-block:40px 380px}
+}
+@media(max-width:480px){
+ .steps{grid-template-columns:minmax(0,1fr);gap:26px}
+ .steps li{display:grid;grid-template-columns:72px 1fr;column-gap:16px}
+ .steps svg{width:72px;height:72px;grid-row:span 2;margin:0}
+ .flow div,.flow .arrow{grid-template-columns:7em 1fr;gap:12px}
+ .flow b{font-size:1.15rem;padding:14px 6px}
+ .row .btn{width:100%}.row{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero dark" id="top">
+<svg id="art" viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="A temple tower at dusk with rows of burning oil lamps in front"></svg>
+<div class="wrap">
+<nav aria-label="Main">
+<b><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="96" fill="#fff"/><path d="M256 104c44 58 62 88 62 122a62 62 0 0 1-124 0c0-34 18-64 62-122z" fill="#f5bd1f"/><path d="M112 300h288c0 62-58 108-144 108s-144-46-144-108z" fill="#8a1230"/></svg><span data-ta="தீபம் கனெக்ட்">Deepam Connect</span></b>
+<a href="#how" data-ta="எப்படிச் செயல்படுகிறது">How it works</a>
+<a href="#who" data-ta="யார் சேரலாம்">Who can join</a>
+<a href="#questions" data-ta="கேள்விகள்">Questions</a>
+<button type="button" id="lang" lang="ta">தமிழ்</button>
+</nav>
+<div class="say">
+<h1 data-ta="கோயிலுக்கு விளக்கு எண்ணெய் வழங்குங்கள்">Give lamp oil to a temple</h1>
+<p data-ta="ஒரு கோயிலையும் ஓர் உள்ளூர் கடையையும் தேர்ந்தெடுங்கள். கடைக்கு நேரடியாகப் பணம் செலுத்துங்கள். கடை எண்ணெயைக் கோயிலுக்குக் கொண்டு சேர்க்கும்.">Choose a temple and a local shop. Pay the shop directly. The shop delivers the oil to the temple.</p>
+<div class="row"><a class="btn" href="#join" data-ta="முதலில் சேருங்கள்">Be one of the first</a><a class="btn out" href="#how" data-ta="எப்படிச் செயல்படுகிறது">See how it works</a></div>
+<p class="state" data-ta="இப்போது சோதனையில் உள்ளது. முதலில் தமிழ்நாட்டில் தொடங்கும்.">Now in testing. Opens first in Tamil Nadu.</p>
+</div>
+</div>
+</header>
+<main>
+<section class="band" id="how"><div class="wrap">
+<h2 data-ta="உங்கள் கையிலிருந்து கோயில் விளக்கு வரை, நான்கு படிகள்">Four steps from you to the temple lamp</h2>
+<ol class="steps">
+<li><svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#f9f1f2"/><path d="M27 66V50l4-3V36l4-3v-9l7-8 7 8v9l4 3v11l4 3v16z" fill="#8a1230"/><path d="M37 66V56a5 5 0 0 1 10 0v10z" fill="#f5bd1f"/><path d="M35 34h14M31 47h22" stroke="#f9f1f2" stroke-width="2"/></svg><h3 data-ta="கோயிலையும் எண்ணெயையும் தேர்ந்தெடுங்கள்">Choose the temple and the oil</h3><p data-ta="கோயிலுக்கு இந்த மாதம் எவ்வளவு தேவை என்பதைப் பாருங்கள்: தீப எண்ணெய், நெய் அல்லது கடலை எண்ணெய்.">See what the temple needs this month: deepam oil, ghee or groundnut oil.</p></li>
+<li><svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#f9f1f2"/><path d="M22 40h40v25H22z" fill="#6b0f2a"/><path d="M19 24h46l4 14H15z" fill="#8a1230"/><path d="M26 24h8l-2 14h-9zM42 24h8l3 14h-9z" fill="#f5bd1f"/><path d="M28 46h13v19H28z" fill="#f5bd1f"/><path d="M46 46h11v10H46z" fill="#f9f1f2"/></svg><h3 data-ta="ஒரு கடை ஏற்றுக்கொள்ளும்">A shop accepts</h3><p data-ta="கோயிலுக்குக் கொண்டு சேர்க்கும் கடையைத் தேர்ந்தெடுங்கள். கடை ஏற்றுக்கொண்ட பிறகுதான் நீங்கள் பணம் செலுத்துவீர்கள்.">Choose a shop that delivers there. You pay only after the shop accepts.</p></li>
+<li><svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#f9f1f2"/><rect x="28" y="15" width="28" height="54" rx="5" fill="#8a1230"/><rect x="31" y="21" width="22" height="39" fill="#fff"/><text x="42" y="48" text-anchor="middle" font-size="22" font-weight="700" fill="#8a1230">₹</text><circle cx="42" cy="64.500" r="2" fill="#f5bd1f"/></svg><h3 data-ta="கடைக்கு UPI மூலம் பணம் செலுத்துங்கள்">Pay the shop by UPI</h3><p data-ta="பணம் கடையின் சொந்தக் கணக்கிற்கு நேரடியாகச் செல்லும்.">The money goes straight to the shop's own account.</p></li>
+<li><svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#f9f1f2"/><path d="M42 14c8 11 11 16 11 22a11 11 0 0 1-22 0c0-6 3-11 11-22z" fill="#f5bd1f"/><path d="M16 49h52c0 12-11 19-26 19S16 61 16 49z" fill="#8a1230"/><path d="M16 49h52v3H16z" fill="#c2405d"/></svg><h3 data-ta="கடை கோயிலுக்குக் கொண்டு சேர்க்கும்">The shop delivers to the temple</h3><p data-ta="ஏற்றுக்கொண்டு பணம் பெற்ற கடை, அந்த எண்ணெயைக் கொண்டு சேர்க்க வேண்டும்.">A shop that accepted and was paid must deliver.</p></li>
+</ol>
+</div></section>
+
+<section class="band money"><div class="wrap">
+<div><h2 data-ta="உங்கள் பணம் OnlyAI-க்கு வருவதே இல்லை">Your money never comes to OnlyAI</h2>
+<p data-ta="நீங்கள் கடைக்கு நேரடியாகப் பணம் செலுத்துகிறீர்கள். நன்கொடையாளர்களும் கோயில்களும் OnlyAI-க்கு எதுவும் செலுத்த வேண்டியதில்லை. கடைகள் மட்டும் மாதக் கட்டணம் செலுத்தும்; அது இலவச முன்னோட்டக் காலத்திற்குப் பிறகு தொடங்கும்.">You pay the shop directly. Donors and temples pay OnlyAI nothing. Only shops pay a monthly fee, and it starts after the free pilot.</p></div>
+<div class="flow">
+<div><b data-ta="நன்கொடையாளர்">Donor</b><i data-ta="கோயிலையும் கடையையும் தேர்ந்தெடுப்பவர்">chooses the temple and the shop</i></div>
+<div class="arrow"><svg viewBox="0 0 26 46" aria-hidden="true"><path d="M13 0v36M3 28l10 14 10-14" fill="none" stroke="#2b0d16" stroke-width="5"/></svg><i data-ta="பணம், UPI மூலம்">money, by UPI</i></div>
+<div><b data-ta="கடை">Shop</b><i data-ta="விலையைத் தானே முடிவு செய்யும்">sets its own price</i></div>
+<div class="arrow"><svg viewBox="0 0 26 46" aria-hidden="true"><path d="M13 0v36M3 28l10 14 10-14" fill="none" stroke="#2b0d16" stroke-width="5"/></svg><i data-ta="எண்ணெய் அல்லது நெய்">oil or ghee</i></div>
+<div><b data-ta="கோயில்">Temple</b><i data-ta="விளக்கேற்றும்">lights the lamps</i></div>
+</div>
+</div></section>
+
+<section class="band see"><div class="wrap">
+<div class="phone" role="img" aria-label="Example of a temple page in the app: the temple's name, and how much oil it still needs this month">
+<header data-ta="தீபம் கனெக்ட்">Deepam Connect</header>
+<section><h3 data-ta="மாதிரிக் கோயில்">Sample Temple</h3><small data-ta="மதுரை மாவட்டம்">Madurai district</small>
+<div class="need"><span><em style="font-style:normal" data-ta="தீப எண்ணெய்">Deepam oil</em><em style="font-style:normal" data-ta="20 லிட்டர்">20 litres</em></span><div class="bar"><u style="width:40%"></u><s style="width:25%"></s></div><small data-ta="வந்து சேர்ந்தது: 8. முன்பதிவு: 5">8 delivered, 5 reserved</small></div>
+<div class="need"><span><em style="font-style:normal" data-ta="நெய்">Ghee</em><em style="font-style:normal" data-ta="5 கிலோ">5 kg</em></span><div class="bar"><u style="width:20%"></u></div><small data-ta="வந்து சேர்ந்தது: 1. முன்பதிவு: 0">1 delivered, 0 reserved</small></div>
+<div class="fake" data-ta="நன்கொடை வழங்கவும்">Donate</div>
+<small data-ta="மாதிரி எண்கள்">Example numbers</small></section>
+</div>
+<div><h2 data-ta="கொடுப்பதற்கு முன், என்ன தேவை என்று பாருங்கள்">See what is needed before you give</h2>
+<ul class="facts">
+<li><h3 data-ta="மாதத் தேவை">The monthly need</h3><p data-ta="கோயில் தனக்குத் தேவையான அளவைச் சொல்கிறது. வந்து சேர்ந்ததும் முன்பதிவானதும் அதில் தெரியும்; எனவே யாரும் தேவைக்கு அதிகமாக வழங்க மாட்டார்கள்.">The temple says how much it needs. The page shows what has arrived and what is reserved, so nobody gives too much.</p></li>
+<li><h3 data-ta="சரிபார்க்கப்பட்ட கடைகள்">Checked shops</h3><p data-ta="கடையின் முகவரி, ஆவணங்கள், பணம் பெறும் கணக்கு ஆகியவற்றை OnlyAI பணியாளர்கள் முதலில் சரிபார்ப்பார்கள். பிறகு கடை ஓர் ஒப்பந்தத்தில் கையொப்பமிடும்.">OnlyAI staff first check the address, the documents and the payment account of a shop. Then the shop signs an agreement.</p></li>
+<li><h3 data-ta="தெளிவான குறிப்பு">A clear label</h3><p data-ta="புதிய கோயிலில் “இன்னும் உறுதி செய்யப்படவில்லை” என்ற குறிப்பு இருக்கும். OnlyAI சரிபார்த்த பிறகு அது நீக்கப்படும்.">A new temple has the label “Not yet confirmed” until OnlyAI has checked it.</p></li>
+</ul></div>
+</div></section>
+
+<section class="band who" id="who"><div class="wrap">
+<h2 data-ta="யார் சேரலாம்">Who can join</h2>
+<div class="three">
+<article><h3 data-ta="நன்கொடையாளர்கள்">Donors</h3><p class="cost" data-ta="OnlyAI-க்குக் கட்டணம் இல்லை">No fee to OnlyAI</p><ul>
+<li data-ta="பெயர், ஊர் அல்லது அருகிலுள்ள இடம் மூலம் கோயிலைத் தேடுங்கள்">Find a temple by name, by place or near you</li>
+<li data-ta="கடையிடம் கேட்கும் முன் விலையைப் பாருங்கள்">See the price before you ask a shop</li>
+<li data-ta="உங்கள் நன்கொடைகளை ஒரே பட்டியலில் பாருங்கள்">See your donations in one list</li></ul>
+<a href="mailto:ksureshk@onlyai.one?subject=Deepam%20Connect%20-%20donor" data-ta="நன்கொடையாளராக எழுதுங்கள்">Write to us as a donor</a></article>
+<article><h3 data-ta="கோயில்கள்">Temples</h3><p class="cost" data-ta="OnlyAI-க்குக் கட்டணம் இல்லை">No fee to OnlyAI</p><ul>
+<li data-ta="உங்கள் மொபைல் எண்ணுடன் நேரடியாகச் சேருங்கள்">Join directly with your mobile number</li>
+<li data-ta="மாதத்திற்கு எவ்வளவு எண்ணெயும் நெய்யும் தேவை என்று சொல்லுங்கள்">Say how much oil and ghee you need each month</li>
+<li data-ta="வரைபடத்தில் உங்கள் கோயிலைக் காட்டுங்கள்">Show your temple on the map</li></ul>
+<a href="mailto:ksureshk@onlyai.one?subject=Deepam%20Connect%20-%20temple" data-ta="கோயிலாக எழுதுங்கள்">Write to us as a temple</a></article>
+<article><h3 data-ta="கடைகள்">Shops</h3><p class="cost" data-ta="முன்னோட்டக் காலம் இலவசம், பிறகு மாதக் கட்டணம்">Free pilot, then a monthly fee</p><ul>
+<li data-ta="விலையையும் கொண்டு சேர்க்கும் பகுதியையும் நீங்களே முடிவு செய்யுங்கள்">Set your own prices and delivery area</li>
+<li data-ta="பணத்தை உங்கள் சொந்தக் கணக்கில் பெறுங்கள்">Receive the money in your own account</li>
+<li data-ta="மிக அருகில் உள்ள கடை முதலில் வரும்; கட்டணம் இதை மாற்றாது">The nearest shop comes first, and the fee does not change this</li></ul>
+<a href="mailto:ksureshk@onlyai.one?subject=Deepam%20Connect%20-%20shop" data-ta="கடையாக எழுதுங்கள்">Write to us as a shop</a></article>
+</div>
+</div></section>
+
+<section class="band" id="questions"><div class="wrap ask">
+<h2 data-ta="கேள்விகள்">Questions</h2>
+<div>
+<details open><summary data-ta="இப்போதே நன்கொடை வழங்க முடியுமா?">Can I give today?</summary><p data-ta="இன்னும் முடியாது. சேவை இப்போது சோதனையில் உள்ளது. நீங்கள் எங்களுக்கு எழுதினால், தொடங்கும்போது தெரிவிப்போம்.">Not yet. The service is still being tested. Write to us, and we will tell you when it opens.</p></details>
+<details><summary data-ta="கடை பதில் சொல்லாவிட்டால் என்ன ஆகும்?">What if the shop does not answer?</summary><p data-ta="24 மணி நேரத்திற்குப் பிறகு கோரிக்கை முடிவடையும். நீங்கள் எதுவும் செலுத்தியிருக்க மாட்டீர்கள்; வேறொரு கடையைத் தேர்ந்தெடுக்கலாம்.">The request ends after 24 hours. You have paid nothing, and you can choose another shop.</p></details>
+<details><summary data-ta="கடை என் பெயரைப் பார்க்குமா?">Does the shop see my name?</summary><p data-ta="உங்கள் பெயரையோ எண்ணையோ நாங்கள் கடைக்குக் கொடுப்பதில்லை. ஆனால் நீங்கள் பணம் செலுத்தும்போது, உங்கள் UPI செயலி உங்கள் பெயரைக் கடைக்குக் காட்டும்.">We do not give your name or number to the shop. But when you pay, your UPI app shows your name to the shop.</p></details>
+<details><summary data-ta="எந்த மொழிகளில் உள்ளது?">Which languages does it have?</summary><p data-ta="தமிழ் மற்றும் ஆங்கிலம். மொபைல் போனிலும் கணினியிலும் செயல்படும்.">Tamil and English. It works on a phone and on a computer.</p></details>
+</div>
+</div></section>
+
+<section class="band dark join" id="join"><div class="wrap">
+<h2 data-ta="முதல் கோயில்களையும் கடைகளையும் தேடுகிறோம்">We are looking for the first temples and shops</h2>
+<p data-ta="உங்கள் கோயில் அல்லது கடையின் பெயரையும் ஊரையும் எங்களுக்குத் தெரிவியுங்கள். எங்களை அழைக்கலாம் அல்லது எழுதலாம், தமிழிலோ ஆங்கிலத்திலோ.">Call or write to us with the name of your temple or shop, and your town. Tamil or English is fine.</p>
+<div class="row"><a class="btn" href="tel:+919962987678" data-ta="அழைக்கவும்">Call us</a><a class="btn out" href="mailto:ksureshk@onlyai.one?subject=Deepam%20Connect" data-ta="மின்னஞ்சல் அனுப்புங்கள்">Send an email</a></div>
+<p><span data-ta="மொபைல்">Mobile</span>: <a class="num" href="tel:+919962987678">+91 99629 87678</a><br><span data-ta="மின்னஞ்சல்">Email</span>: <a href="mailto:ksureshk@onlyai.one?subject=Deepam%20Connect">ksureshk@onlyai.one</a></p>
+</div></section>
+</main>
+<footer><div class="wrap"><span data-ta="தீபம் கனெக்ட், OnlyAI Technology Solutions வழங்கும் சேவை">Deepam Connect, by OnlyAI Technology Solutions</span><a class="num" href="tel:+919962987678">+91 99629 87678</a><a href="https://ai.onlyai.one">ai.onlyai.one</a></div></footer>
+<script>
+{
+/* The picture: a temple tower (gopuram) and lamps. */
+const flame=(x,y,s)=>`<circle cx="${x}" cy="${y-16*s}" r="${52*s}" fill="url(#glow)"/><path transform="translate(${x} ${y}) scale(${s})" d="M0-40C10-24 13-17 13-9A13 13 0 0 1-13-9C-13-17-10-24 0-40Z" fill="#f5bd1f"/><path transform="translate(${x} ${y}) scale(${s})" d="M0-22C5-14 6-11 6-7A6 6 0 0 1-6-7C-6-11-5-14 0-22Z" fill="#fff4c9"/>`;
+const lamp=(x,y,s)=>`<ellipse cx="${x}" cy="${y+31*s}" rx="${40*s}" ry="${5*s}" fill="#14020a" opacity=".5"/><path transform="translate(${x} ${y}) scale(${s})" d="M-40 0H40C38 20 22 31 0 31S-38 20-40 0Z" fill="#a8482c"/><path transform="translate(${x} ${y}) scale(${s})" d="M8 31C26 28 38 18 40 0H22C22 14 18 24 8 31Z" fill="#74281c"/><ellipse cx="${x}" cy="${y}" rx="${40*s}" ry="${6*s}" fill="#dc8a4a"/>${flame(x,y,s)}`;
+const tiers=8,cx=870,base=560;let g='',y=base-118,w=350;
+const half=(w,y,h,w2,f)=>`<path d="M${cx-w/2} ${y}L${cx-w2/2} ${y-h}H${cx+w2/2}L${cx+w/2} ${y}Z" fill="${f}"/>`;
+g+=`<path d="M${cx-190} ${base}V${y}H${cx+190}V${base}Z" fill="#5a1022"/><path d="M${cx-190} ${base}V${y}H${cx-60}V${base}Z" fill="#7a1a2c"/>`;
+for(const d of[-150,-105,105,150])g+=`<path d="M${cx+d-9} ${base}V${y+20}h18V${base}Z" fill="#96293a"/><path d="M${cx+d-14} ${y+20}h28v-8h-28Z" fill="#c65a43"/>`;
+g+=`<path d="M${cx-38} ${base}V${y+42}a38 34 0 0 1 76 0V${base}Z" fill="#f5bd1f"/><path d="M${cx-26} ${base}V${y+48}a26 26 0 0 1 52 0V${base}Z" fill="#fff0b8"/>`;
+for(let i=0;i<tiers;i++){
+ const h=44-i*2.6,n=w-26;
+ g+=`<path d="M${cx-w/2-16} ${y}q4-10 14-11H${cx+w/2+2}q10 1 14 11Z" fill="#d97a4c"/>`;
+ g+=half(w,y-10,h-10,n,i%2?'#7a1a2c':'#8b2234');
+ g+=`<path d="M${cx+w*.16} ${y-10}H${cx+w/2}L${cx+n/2} ${y-h}H${cx+n*.16}Z" fill="#4d0c1d" opacity=".55"/>`;
+ const c=Math.max(3,9-i);
+ for(let k=0;k<c;k++){const x=cx+(k-(c-1)/2)*(n/c),mid=k===(c-1)/2,ww=mid?9:5.500;
+  g+=`<path d="M${x-ww} ${y-12}v-${h*.32}a${ww} ${ww} 0 0 1 ${ww*2} 0v${h*.32}Z" fill="${mid||k%2===i%2?'#f5bd1f':'#c65a43'}"/>`}
+ y-=h;w=n}
+g+=`<path d="M${cx-w/2-12} ${y}q4-9 12-10H${cx+w/2}q8 1 12 10Z" fill="#d97a4c"/><path d="M${cx-w/2} ${y-10}C${cx-w/2-6} ${y-50} ${cx-w/3} ${y-60} ${cx} ${y-60}S${cx+w/2+6} ${y-50} ${cx+w/2} ${y-10}Z" fill="#8b2234"/><path d="M${cx+20} ${y-10}C${cx+34} ${y-34} ${cx+30} ${y-56} ${cx} ${y-60}C${cx+w/3} ${y-60} ${cx+w/2+6} ${y-50} ${cx+w/2} ${y-10}Z" fill="#4d0c1d" opacity=".6"/>`;
+for(let k=-2;k<3;k++){const x=cx+k*w/6,t=y-57+Math.abs(k)*3;g+=`<path d="M${x-5} ${t}q-3-8 5-11q8 3 5 11ZM${x-1.500} ${t-10}L${x} ${t-24}L${x+1.500} ${t-10}Z" fill="#f5bd1f"/>`}
+let stars='';for(let i=0;i<46;i++)stars+=`<circle cx="${(i*263)%1200}" cy="${(i*97)%330}" r="${i%3?1.100:1.800}" fill="#ffe9d2" opacity="${.35+i%4*.14}"/>`;
+let row='';for(let i=0;i<17;i++)row+=lamp(24+i*72,592,.42);
+let front='';for(let i=0;i<8;i++)front+=lamp(70+i*152,654,.86);
+document.getElementById('art').innerHTML=`<defs><radialGradient id="glow"><stop stop-color="#ffcf5a" stop-opacity=".75"/><stop offset="1" stop-color="#ffb03a" stop-opacity="0"/></radialGradient><radialGradient id="sun"><stop stop-color="#ffb65c" stop-opacity=".75"/><stop offset="1" stop-color="#ff8a4c" stop-opacity="0"/></radialGradient></defs>${stars}<circle cx="${cx}" cy="470" r="420" fill="url(#sun)"/><path d="M0 560V500q60-34 120-12q40-46 110-20q70-30 130 14q80-36 150 6q60-20 110 12q50-24 100 0V560ZM1040 560V486q50-36 90-8q40-22 70-4V560Z" fill="#5c1026"/>${g}<path d="M0 558H1200V622H0Z" fill="#4a0a1c"/><path d="M0 558H1200V564H0Z" fill="#a43b34"/>${row}<path d="M0 616H1200V700H0Z" fill="#300613"/><path d="M0 616H1200V621H0Z" fill="#7d2030"/>${front}`;
+
+/* English and Tamil. */
+const root=document.documentElement,button=document.getElementById('lang'),all=[...document.querySelectorAll('[data-ta]')];
+for(const e of all)e.dataset.en=e.textContent;
+const show=l=>{root.lang=l;for(const e of all)e.textContent=e.dataset[l];button.textContent=l==='ta'?'English':'தமிழ்';button.lang=l==='ta'?'en':'ta';try{localStorage.setItem('deepam-page-lang',l)}catch{}};
+button.onclick=()=>show(root.lang==='ta'?'en':'ta');
+try{if(localStorage.getItem('deepam-page-lang')==='ta')show('ta')}catch{}
+}
+</script>
+</body>
+</html>
